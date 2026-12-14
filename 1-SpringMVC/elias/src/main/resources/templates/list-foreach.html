@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Lista de Usuarios</h1>
+
+    <table>
+        <thead>
+            <th>Name</th>
+            <th>Last Name</th>
+            <th>Age</th>
+            <th>Email</th>
+        </thead>
+
+        <tbody>
+            <tr th:each="user: ${users}">
+                <td th:text="${user.name}"></td>
+
+                <td th:if="${user.lastname == null}" th:text="${('No Last Name')}"></td>
+                <td th:text="${user.lastname}"></td>
+
+                <td th:if="${user.age == null}" th:text="${('No Age')}"></td>
+                <td th:text="${user.age}"></td>
+
+                <td th:if="${user.email == null}" th:text="${('No Email')}"></td>
+                <td th:text="${user.email}"></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>

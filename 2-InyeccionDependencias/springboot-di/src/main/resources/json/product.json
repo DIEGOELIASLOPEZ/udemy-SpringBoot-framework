@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Corsair Memoria RAM 32GB",
+        "price": 6959
+    },
+    {
+        "id": 2,
+        "name": "AirPods Pro 4gen",
+        "price": 5220
+    },
+    {
+        "id": 3,
+        "name": "Laptop Asus 324fG",
+        "price": 26679
+    },
+    {
+        "id": 4,
+        "name": "Memoria USB 128GB Kingston",
+        "price": 290
+    },
+    {
+        "id": 5,
+        "name": "Monitor LG UltraGear 27\"",
+        "price": 6490
+    },
+    {
+        "id": 6,
+        "name": "Teclado Mecánico Keychron K2",
+        "price": 2350
+    },
+    {
+        "id": 7,
+        "name": "Mouse Logitech MX Master 3S",
+        "price": 2199
+    },
+    {
+        "id": 8,
+        "name": "SSD NVMe Samsung 980 Pro 1TB",
+        "price": 2450
+    },
+    {
+        "id": 9,
+        "name": "Tarjeta Gráfica RTX 4060 8GB",
+        "price": 7890
+    },
+    {
+        "id": 10,
+        "name": "Audífonos Sony WH-1000XM5",
+        "price": 7499
+    }
+]

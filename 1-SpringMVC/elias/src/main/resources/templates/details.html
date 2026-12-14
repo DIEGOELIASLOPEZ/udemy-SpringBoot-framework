@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 th:text="${name}"></h1>
+    <h1 th:text="|${name} ${lastName}|"></h1>
+
+    <ul>
+        <li th:text="|Name: ${name}|"></li>
+        <li th:text="|Last Name: ${lastName}|"></li>
+    </ul>
+
+    <a th:href="@{/list}">List</a>
+    <a th:href="@{/api/params/foo(message= 'Hola probadno esto en spring')}">verListado</a>
+    <a th:href="@{/api/params/foo?message= 'Hola probadno esto en spring'}">verListado</a>
+    <a th:href="@{/api/params/bar(text= 'Audifonos', code =224)}">bar</a>
+
+</body>
+
+</html>

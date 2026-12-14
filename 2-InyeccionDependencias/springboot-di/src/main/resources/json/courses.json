@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "Java Spring Boot",
+        "instructor": "Miguel Angel",
+        "price": 15000
+    },
+    {
+        "id": 2,
+        "title": "Ciencia de Datos",
+        "instructor": "Omar Menodza",
+        "price": 18000
+    },
+    {
+        "id": 3,
+        "title": "Programacion Avanzada",
+        "instructor": "Hiramm Emmanuel ",
+        "price": 12000
+    },
+    {
+        "id": 4,
+        "title": "VideoJuegos",
+        "instructor": "Salgado",
+        "price": 17000
+    },
+    {
+        "id": 5,
+        "title": "Base de Datos",
+        "instructor": "Omar Menodza",
+        "price": 15000
+    }
+]
